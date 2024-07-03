@@ -8,14 +8,22 @@
         ** Date table = CALENDAR(MIN(Transactions[transaction_date]), MAX(Transactions[transaction_date]))**
 - Step 7 : creating new columns to make it easier to visualize the date and time.
  For creating new column following DAX expression was written;
-        **Month = FORMAT('Date table'[Date], "mmm")**
-        **Month Nub = MONTH('Date table'[Date])**
-        **Date Year = FORMAT('Date table'[Date],"mmm yyyy")**
-        **Day Name = FORMAT('Date table'[Date],"ddd")**
-        **Week Numbeer = WEEKNUM('Date table'[Date],1)**
-        **Day Number = FORMAT( 'Date table'[Date], "d")**
-        **Week Day Number = WEEKDAY('Date table'[Date],1)**
-        **Weekday/Weekend = IF( 'Date table'[Day Name] = "Sun" || 'Date table'[Day Name]="Sat" ,"Weekend","Weekday")**
+       
+ **Month = FORMAT('Date table'[Date], "mmm")**
+      
+  **Month Nub = MONTH('Date table'[Date])**
+       
+ **Date Year = FORMAT('Date table'[Date],"mmm yyyy")**
+       
+ **Day Name = FORMAT('Date table'[Date],"ddd")**
+       
+ **Week Numbeer = WEEKNUM('Date table'[Date],1)**
+        
+**Day Number = FORMAT( 'Date table'[Date], "d")**
+        
+**Week Day Number = WEEKDAY('Date table'[Date],1)**
+       
+ **Weekday/Weekend = IF( 'Date table'[Day Name] = "Sun" || 'Date table'[Day Name]="Sat" ,"Weekend","Weekday")**
 - Step 8 : Create a relationship between the two tables by going to model veiw the drag the date column from the Date Table to the transaction_date from the Transactions table.
 - Step 9 : Adding some shapes  and fromating it make it more relevant to start applying some charts.
 - Step 10 : Calculating the KPI's requirments, 
