@@ -36,3 +36,8 @@
 **left join cost_table c**
 
 **on c.yr = cte.yr**
+2-by using the new measure feature we calculated the PROFIT MERGIN the dax expression;
+
+**Profit Margin = (SUM(Query1[Revenue])- SUM(Query1[profit]))/ SUM(Query1[profit])**
+
+3- visualizing the data by showing the AVERAGE REVENUE for the days of the week for each hour, 
